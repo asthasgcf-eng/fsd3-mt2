@@ -77,6 +77,4 @@ Deploy the backend and frontend as separate Render services from this repository
 
 Do not commit `.env` files, MongoDB credentials, or `node_modules`. Use the included `.env.example` files as templates.
 
-## Before submission
 
-Replace the placeholder name and roll number in the footer in `frontend/src/App.jsx`, then verify both services run and push the `frontend/`, `backend/`, and this README to the `fsd3-mt2` GitHub repository.
