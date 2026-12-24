@@ -1,3 +1,8 @@
+# BACKEND:
+https://campus-event-registration-api.onrender.com
+# FRONTEND:
+https://campus-event-registration-system-frontend.onrender.com
+
 # Campus Event Registration System
 
 A full-stack application for managing campus events and registering students. The frontend is a React/Vite single-page app; the backend is a REST API built with Express, Mongoose, and MongoDB.
